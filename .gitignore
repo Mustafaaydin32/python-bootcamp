@@ -1,0 +1,29 @@
+# Python derleme ve önbellek dosyaları
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Sanal ortamlar (venv)
+.venv/
+venv/
+env/
+
+# IDE ve editör ayarları
+.vscode/
+.idea/
+
+# Ortam değişkenleri ve hassas bilgiler (API key, token vs.)
+.env
+
+# Kursun ilerleyen kısımlarında .exe paketleme (PyInstaller) yaparsan oluşacak klasörler
+build/
+dist/
+*.spec
+
+# Ağ dinleme / paket yakalama (Wireshark / Scapy) test çıktıları
+*.pcap
+*.pcapng
+
+# İşletim sistemi gereksizleri
+.DS_Store
+Thumbs.db
